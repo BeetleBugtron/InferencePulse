@@ -1,19 +1,19 @@
 {
   "project": "InferencePulse",
   "window": "24h + all-time SLO evidence",
-  "generated_at": "2026-12-22T14:58:51.490371Z",
+  "generated_at": "2026-12-22T20:46:31.950210Z",
   "headline": {
     "predicted_reliable_qph": 15.93,
     "paid_equivalent_agentic": {
-      "modeled_agentic_turns_per_day": 290.9,
-      "usd_per_day": 7.27,
-      "usd_per_30d": 218.1,
+      "modeled_agentic_turns_per_day": 290.98,
+      "usd_per_day": 7.28,
+      "usd_per_30d": 218.4,
       "quota_verified_usd_per_day": 0.21,
       "quota_verified_usd_per_30d": 6.3
     },
     "providers_meeting_slo": 1,
     "provider_count": 4,
-    "historical_measurements": 28168
+    "historical_measurements": 28188
   },
   "slo_policy": {
     "success_pct": 99.0,
@@ -68,7 +68,7 @@
       "degraded_checks": 0,
       "timeout_checks": 0,
       "median_latency_ms": 1987,
-      "p95_latency_ms": 2696,
+      "p95_latency_ms": 2715,
       "observed_minutes": 20,
       "coverage_pct": 1.39,
       "objective": {
@@ -98,11 +98,11 @@
         "usd_per_day": 0.21,
         "usd_per_30d": 6.25
       },
-      "all_time_checks": 7042,
+      "all_time_checks": 7047,
       "all_time_success_pct": 99.52,
       "all_time_429_pct": 0.44,
       "all_time_timeout_pct": 0.04,
-      "all_time_p95_latency_ms": 2244,
+      "all_time_p95_latency_ms": 2245,
       "slo": {
         "success": {
           "target": ">= 99%",
@@ -121,7 +121,7 @@
         },
         "p95_latency": {
           "target": "< 5000 ms",
-          "actual": 2244,
+          "actual": 2245,
           "pass": true
         }
       },
@@ -203,7 +203,7 @@
         ]
       },
       "current_status": "up",
-      "last_check": "2026-12-22T14:57:56.776650Z"
+      "last_check": "2026-12-22T20:45:49.094554Z"
     },
     "unorouter": {
       "name": "UnoRouter",
@@ -232,7 +232,7 @@
         "reference_input_usd_per_m": 0.15,
         "reference_output_usd_per_m": 0.5,
         "value_per_request_usd": 0.025,
-        "request_capacity_turns_per_day": 55.62,
+        "request_capacity_turns_per_day": 55.58,
         "published_daily_token_quota": null,
         "token_quota_status": "unknown_shared_upstream",
         "token_quota_label": "No per-user daily token quota published; upstream pool is shared",
@@ -240,30 +240,30 @@
         "token_limited_turns_per_day": null,
         "quota_verified": false,
         "limiting_factor": "request_capacity; token quota unknown",
-        "modeled_agentic_turns_per_day": 55.62,
-        "modeled_tokens_per_day": 6674467,
+        "modeled_agentic_turns_per_day": 55.58,
+        "modeled_tokens_per_day": 6669732,
         "usd_per_day": 1.39,
-        "usd_per_30d": 41.72
+        "usd_per_30d": 41.69
       },
-      "all_time_checks": 7042,
-      "all_time_success_pct": 14.48,
-      "all_time_429_pct": 18.03,
-      "all_time_timeout_pct": 13.02,
+      "all_time_checks": 7047,
+      "all_time_success_pct": 14.47,
+      "all_time_429_pct": 18.02,
+      "all_time_timeout_pct": 13.01,
       "all_time_p95_latency_ms": 20721,
       "slo": {
         "success": {
           "target": ">= 99%",
-          "actual": 14.48,
+          "actual": 14.47,
           "pass": false
         },
         "rate_limit": {
           "target": "<= 1%",
-          "actual": 18.03,
+          "actual": 18.02,
           "pass": false
         },
         "timeout": {
           "target": "<= 1%",
-          "actual": 13.02,
+          "actual": 13.01,
           "pass": false
         },
         "p95_latency": {
@@ -1490,7 +1490,7 @@
         ]
       },
       "current_status": "auth_error",
-      "last_check": "2026-12-22T14:57:56.776829Z"
+      "last_check": "2026-12-22T20:45:49.094907Z"
     },
     "orcarouter": {
       "name": "OrcaRouter",
@@ -1511,7 +1511,7 @@
         "source": "inferencepulse"
       },
       "tested_qph": 16.0,
-      "predicted_reliable_qph": 3.99,
+      "predicted_reliable_qph": 4.0,
       "paid_equivalent_agentic": {
         "assumed_input_tokens_per_request": 100000,
         "assumed_output_tokens_per_request": 20000,
@@ -1519,7 +1519,7 @@
         "reference_input_usd_per_m": 0.15,
         "reference_output_usd_per_m": 0.5,
         "value_per_request_usd": 0.025,
-        "request_capacity_turns_per_day": 95.75,
+        "request_capacity_turns_per_day": 95.96,
         "published_daily_token_quota": null,
         "token_quota_status": "rate_limited_no_fixed_credit",
         "token_quota_label": "Free use described as rate-limited; numeric token cap not published",
@@ -1527,25 +1527,25 @@
         "token_limited_turns_per_day": null,
         "quota_verified": false,
         "limiting_factor": "request_capacity; token quota unknown",
-        "modeled_agentic_turns_per_day": 95.75,
-        "modeled_tokens_per_day": 11490554,
-        "usd_per_day": 2.39,
-        "usd_per_30d": 71.82
+        "modeled_agentic_turns_per_day": 95.96,
+        "modeled_tokens_per_day": 11515096,
+        "usd_per_day": 2.4,
+        "usd_per_30d": 71.97
       },
-      "all_time_checks": 7042,
-      "all_time_success_pct": 24.94,
-      "all_time_429_pct": 74.77,
+      "all_time_checks": 7047,
+      "all_time_success_pct": 24.99,
+      "all_time_429_pct": 74.71,
       "all_time_timeout_pct": 0.28,
       "all_time_p95_latency_ms": 5241,
       "slo": {
         "success": {
           "target": ">= 99%",
-          "actual": 24.94,
+          "actual": 24.99,
           "pass": false
         },
         "rate_limit": {
           "target": "<= 1%",
-          "actual": 74.77,
+          "actual": 74.71,
           "pass": false
         },
         "timeout": {
@@ -2237,7 +2237,7 @@
         ]
       },
       "current_status": "up",
-      "last_check": "2026-12-22T14:57:56.777033Z"
+      "last_check": "2026-12-22T20:45:49.095192Z"
     },
     "nvidia": {
       "name": "NVIDIA NIM",
@@ -2258,7 +2258,7 @@
         "source": "published"
       },
       "tested_qph": 16.0,
-      "predicted_reliable_qph": 5.47,
+      "predicted_reliable_qph": 5.46,
       "paid_equivalent_agentic": {
         "assumed_input_tokens_per_request": 100000,
         "assumed_output_tokens_per_request": 20000,
@@ -2266,7 +2266,7 @@
         "reference_input_usd_per_m": 0.15,
         "reference_output_usd_per_m": 0.5,
         "value_per_request_usd": 0.025,
-        "request_capacity_turns_per_day": 131.2,
+        "request_capacity_turns_per_day": 131.11,
         "published_daily_token_quota": null,
         "token_quota_status": "unknown",
         "token_quota_label": "No verified daily token quota in InferencePulse",
@@ -2274,20 +2274,20 @@
         "token_limited_turns_per_day": null,
         "quota_verified": false,
         "limiting_factor": "request_capacity; token quota unknown",
-        "modeled_agentic_turns_per_day": 131.2,
-        "modeled_tokens_per_day": 15743891,
+        "modeled_agentic_turns_per_day": 131.11,
+        "modeled_tokens_per_day": 15732720,
         "usd_per_day": 3.28,
-        "usd_per_30d": 98.4
+        "usd_per_30d": 98.33
       },
-      "all_time_checks": 7042,
-      "all_time_success_pct": 34.17,
+      "all_time_checks": 7047,
+      "all_time_success_pct": 34.14,
       "all_time_429_pct": 0.0,
-      "all_time_timeout_pct": 65.81,
+      "all_time_timeout_pct": 65.83,
       "all_time_p95_latency_ms": 21460,
       "slo": {
         "success": {
           "target": ">= 99%",
-          "actual": 34.17,
+          "actual": 34.14,
           "pass": false
         },
         "rate_limit": {
@@ -2297,7 +2297,7 @@
         },
         "timeout": {
           "target": "<= 1%",
-          "actual": 65.81,
+          "actual": 65.83,
           "pass": false
         },
         "p95_latency": {
@@ -2315,17 +2315,11 @@
         "incidents": []
       },
       "timeout_incidents": {
-        "count": 1103,
+        "count": 1104,
         "median_duration_seconds": 300,
         "p95_duration_seconds": 300,
         "longest_duration_seconds": 480,
         "incidents": [
-          {
-            "start": "2026-11-14T08:05:31.067687Z",
-            "end": "2026-11-14T08:09:31.068448Z",
-            "duration_seconds": 300,
-            "checks": 5
-          },
           {
             "start": "2026-11-14T15:00:08.667781Z",
             "end": "2026-11-14T15:03:08.668561Z",
@@ -2919,11 +2913,17 @@
             "end": "2026-12-22T14:57:56.777709Z",
             "duration_seconds": 300,
             "checks": 5
+          },
+          {
+            "start": "2026-12-22T20:41:49.094637Z",
+            "end": "2026-12-22T20:45:49.095953Z",
+            "duration_seconds": 300,
+            "checks": 5
           }
         ]
       },
       "current_status": "timeout",
-      "last_check": "2026-12-22T14:57:56.777709Z"
+      "last_check": "2026-12-22T20:45:49.095953Z"
     }
   }
 }
